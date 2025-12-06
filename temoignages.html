@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Témoignages Parcoursup | Retours d'expérience d'étudiants</title>
+    <meta name="description" content="Découvrez les témoignages d'étudiants qui sont passés par Parcoursup. IUT, prépa, BTS, écoles... Des parcours variés et des conseils concrets.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
+</head>
+<body class="has-promo-banner">
+    <script>
+        function closeBanner() {
+            var banner = document.getElementById('promoBanner');
+            if (banner) {
+                banner.style.display = 'none';
+                document.body.classList.remove('has-promo-banner');
+                document.body.classList.add('promo-hidden');
+                sessionStorage.setItem('promoBannerClosed', 'true');
+            }
+        }
+    </script>
+    <!-- Promo Banner -->
+    <div class="promo-banner" id="promoBanner">
+        <div class="promo-banner-content">
+            <span class="promo-badge">Lancement 2026</span>
+            <span class="promo-text"><strong>Offre spéciale</strong> — E-book à 14,90€ au lieu de 29€ + accès groupe WhatsApp offert</span>
+            <a href="ebook.html" class="promo-cta">
+                <span>En profiter</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+        </div>
+        <button class="promo-close" onclick="closeBanner()" aria-label="Fermer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+                <span class="logo-text">Vasco<span class="logo-accent">Preun</span></span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="coaching.html" class="nav-link">Coaching</a></li>
+                <li><a href="temoignages.html" class="nav-link active">Témoignages</a></li>
+                <li><a href="a-propos.html" class="nav-link">L'Expert</a></li>
+                <li><a href="ebook.html" class="nav-link cta-nav">E-Book</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg">
+            <div class="page-header-gradient"></div>
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="page-header-content">
+                <span class="page-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> TÉMOIGNAGES</span>
+                <h1 class="page-title">Ils sont passés par <span class="title-gradient">Parcoursup</span></h1>
+                <p class="page-subtitle">Des parcours différents, des conseils précieux issus d'expériences réelles</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Intro -->
+    <section class="testimonials-intro">
+        <div class="container">
+            <div class="intro-content">
+                <p class="intro-text">
+                    Parcoursup, c'est des chiffres, des stratégies, mais surtout <strong>des humains</strong>. 
+                    Cette section donne la parole à des étudiants aux parcours très différents — IUT, BTS, prépa, écoles... 
+                    Tous ont accepté de partager sincèrement ce qu'ils ont vécu, ce qu'ils referaient, ou pas.
+                </p>
+                <div class="intro-legend">
+                    <div class="legend-item">
+                        <span class="legend-badge legend-success">✓ Parcours direct</span>
+                        <p>Parcours direct et réussi</p>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-badge legend-special">↻ Réorientation</span>
+                        <p>Réorientation réussie</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages Grid -->
+    <section class="testimonials-full">
+        <div class="container">
+            <!-- Témoignage 1 - Noémie -->
+            <div class="testimonial-full-card reveal">
+                <div class="tfc-header">
+                    <div class="tfc-avatar">
+                        <span>NK</span>
+                    </div>
+                    <div class="tfc-info">
+                        <h3>Noémie Karoutchi</h3>
+                        <span class="tfc-formation">IUT Techniques de Commercialisation</span>
+                        <span class="tfc-badge tfc-success">✓ Parcours réussi</span>
+                    </div>
+                </div>
+                
+                <blockquote class="tfc-quote">
+                    "J'ai choisi TC parce que c'était la suite logique après STMG. Un peu comme une école de commerce... mais gratuite."
+                </blockquote>
+                
+                <div class="tfc-details">
+                    <div class="tfc-detail">
+                        <h4>💡 Conseil</h4>
+                        <p>Super alternative à une école de commerce si tu aimes la com' et le marketing. Prends le temps de visiter les formations en JPO avant de choisir.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Témoignage 2 - Lucie-Marie -->
+            <div class="testimonial-full-card reveal">
+                <div class="tfc-header">
+                    <div class="tfc-avatar">
+                        <span>LN</span>
+                    </div>
+                    <div class="tfc-info">
+                        <h3>Lucie-Marie Nouet</h3>
+                        <span class="tfc-formation">Université — Licence de Droit</span>
+                        <span class="tfc-badge tfc-success">✓ Parcours réussi</span>
+                    </div>
+                </div>
+                
+                <blockquote class="tfc-quote">
+                    "À la fac, tu apprends autant sur toi-même que sur ta formation."
+                </blockquote>
+                
+                <div class="tfc-details">
+                    <div class="tfc-detail">
+                        <h4>💡 Conseil</h4>
+                        <p>S'y mettre tôt et ne pas accumuler de retard. Aller en cours aide énormément à retenir. Le droit ouvre beaucoup de portes et permet de se réorienter facilement.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Témoignage 3 - Lucas -->
+            <div class="testimonial-full-card reveal">
+                <div class="tfc-header">
+                    <div class="tfc-avatar avatar-special">
+                        <span>LS</span>
+                    </div>
+                    <div class="tfc-info">
+                        <h3>Lucas Soriano</h3>
+                        <span class="tfc-formation">EM Lyon — Bachelor in Business</span>
+                        <span class="tfc-badge tfc-special">🎓 École de commerce</span>
+                    </div>
+                </div>
+                
+                <blockquote class="tfc-quote">
+                    "Dans le business, ce qui compte vraiment, c'est l'envie d'agir et les personnes dont tu t'entoures."
+                </blockquote>
+                
+                <div class="tfc-details">
+                    <div class="tfc-detail">
+                        <h4>💡 Conseil</h4>
+                        <p>Profite de tout : les profs entrepreneurs, le réseau, et les opportunités. Renseigne-toi bien sur le contenu des formations et spécialise-toi tôt.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="testimonials-cta">
+        <div class="container">
+            <div class="cta-box">
+                <div class="cta-box-content">
+                    <h3><svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> Plus de témoignages dans le guide</h3>
+                    <p>Découvrez <strong>10+ témoignages complets</strong> dans l'e-book, avec des profils encore plus variés : école d'ingénieur, médecine, arts, apprentissage...</p>
+                    <a href="ebook.html" class="btn btn-primary">
+                        <span>Voir l'E-Book</span>
+                        <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistiques -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card reveal">
+                    <span class="stat-value">900K+</span>
+                    <span class="stat-desc">Candidats sur Parcoursup chaque année</span>
+                </div>
+                <div class="stat-card reveal">
+                    <span class="stat-value">23 000</span>
+                    <span class="stat-desc">Formations disponibles</span>
+                </div>
+                <div class="stat-card reveal">
+                    <span class="stat-value">10</span>
+                    <span class="stat-desc">Vœux maximum à formuler</span>
+                </div>
+                <div class="stat-card reveal">
+                    <span class="stat-value">93%</span>
+                    <span class="stat-desc">Des candidats obtiennent une proposition</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+                        <span class="logo-text">Vasco<span class="logo-accent">Preun</span></span>
+                    </a>
+                    <p class="footer-tagline">Votre guide vers la réussite Parcoursup</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li><a href="index.html">Accueil</a></li>
+                            <li><a href="ebook.html">E-Book</a></li>
+                            <li><a href="coaching.html">Coaching</a></li>
+                            <li><a href="temoignages.html">Témoignages</a></li>
+                            <li><a href="a-propos.html">L'Expert</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Contact</h4>
+                        <ul>
+                            <li><a href="mailto:contact@vascopreun.fr">contact@vascopreun.fr</a></li>
+                            <li><a href="contact.html">Nous contacter</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Légal</h4>
+                        <ul>
+                            <li><a href="#">Mentions légales</a></li>
+                            <li><a href="#">CGV</a></li>
+                            <li><a href="#">Confidentialité</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Vasco Preun. Tous droits réservés.</p>
+                <p class="footer-credit">Fait avec <svg class="inline-icon heart-icon" viewBox="0 0 24 24" fill="currentColor" stroke="none" width="14" height="14"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> pour les futurs étudiants</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

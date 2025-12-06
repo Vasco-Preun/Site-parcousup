@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merci pour votre achat ! | Vasco Preun</title>
+    <meta name="description" content="Téléchargez votre guide Parcoursup 2025-2026">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
+    <style>
+        .success-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: var(--space-2xl);
+            background: linear-gradient(135deg, rgba(0, 51, 102, 0.03) 0%, rgba(255, 153, 0, 0.03) 100%);
+        }
+        
+        .success-card {
+            background: var(--color-white);
+            border-radius: var(--radius-2xl);
+            padding: var(--space-3xl);
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+            box-shadow: var(--shadow-2xl);
+            border: 2px solid var(--color-success);
+        }
+        
+        .success-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--color-success) 0%, #059669 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto var(--space-xl);
+            animation: successPop 0.5s ease;
+        }
+        
+        .success-icon svg {
+            width: 40px;
+            height: 40px;
+            stroke: white;
+        }
+        
+        @keyframes successPop {
+            0% { transform: scale(0); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        
+        .success-title {
+            font-size: 2rem;
+            margin-bottom: var(--space-md);
+            color: var(--color-success);
+        }
+        
+        .success-message {
+            font-size: 1.125rem;
+            color: var(--color-text-light);
+            margin-bottom: var(--space-2xl);
+            line-height: 1.7;
+        }
+        
+        .download-section {
+            background: var(--color-bg);
+            padding: var(--space-xl);
+            border-radius: var(--radius-xl);
+            margin-bottom: var(--space-xl);
+        }
+        
+        .download-section h3 {
+            font-size: 1.125rem;
+            margin-bottom: var(--space-md);
+        }
+        
+        .btn-download {
+            background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+            color: white;
+            padding: var(--space-lg) var(--space-2xl);
+            border-radius: var(--radius-lg);
+            font-size: 1.125rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-sm);
+            transition: all var(--transition-base);
+            box-shadow: 0 4px 14px rgba(0, 51, 102, 0.3);
+        }
+        
+        .btn-download:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 51, 102, 0.4);
+        }
+        
+        .btn-download svg {
+            width: 24px;
+            height: 24px;
+        }
+        
+        .whatsapp-section {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            padding: var(--space-lg);
+            border-radius: var(--radius-lg);
+            margin-bottom: var(--space-xl);
+        }
+        
+        .whatsapp-section h4 {
+            color: white;
+            font-size: 1rem;
+            margin-bottom: var(--space-sm);
+        }
+        
+        .whatsapp-section p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.875rem;
+            margin-bottom: var(--space-md);
+        }
+        
+        .btn-whatsapp {
+            background: white;
+            color: #128C7E;
+            padding: var(--space-sm) var(--space-lg);
+            border-radius: var(--radius-full);
+            font-weight: 600;
+            font-size: 0.9375rem;
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-xs);
+            transition: all var(--transition-fast);
+        }
+        
+        .btn-whatsapp:hover {
+            transform: scale(1.05);
+        }
+        
+        .next-steps {
+            text-align: left;
+            margin-bottom: var(--space-xl);
+        }
+        
+        .next-steps h4 {
+            font-size: 1rem;
+            margin-bottom: var(--space-md);
+            color: var(--color-text);
+        }
+        
+        .next-steps ul {
+            list-style: none;
+        }
+        
+        .next-steps li {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-sm);
+            padding: var(--space-sm) 0;
+            font-size: 0.9375rem;
+            color: var(--color-text-light);
+        }
+        
+        .next-steps li span {
+            color: var(--color-success);
+            font-weight: 700;
+        }
+        
+        .back-home {
+            color: var(--color-text-muted);
+            font-size: 0.875rem;
+        }
+        
+        .back-home a {
+            color: var(--color-primary);
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <section class="success-page">
+        <div class="success-card">
+            <div class="success-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+            </div>
+            
+            <h1 class="success-title">Merci pour votre achat !</h1>
+            <p class="success-message">
+                Votre paiement a été confirmé. Vous pouvez maintenant télécharger votre guide et rejoindre le groupe WhatsApp.
+            </p>
+            
+            <div class="download-section">
+                <h3>📚 Télécharger le Guide</h3>
+                <a href="guide-parcoursup-2026.pdf" download class="btn-download">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                        <polyline points="7 10 12 15 17 10"/>
+                        <line x1="12" y1="15" x2="12" y2="3"/>
+                    </svg>
+                    Télécharger le PDF
+                </a>
+            </div>
+            
+            <div class="whatsapp-section">
+                <h4>💬 Groupe WhatsApp Privé</h4>
+                <p>Rejoignez la communauté pour poser vos questions et échanger avec d'autres candidats !</p>
+                <a href="https://chat.whatsapp.com/VOTRE_LIEN_ICI" target="_blank" class="btn-whatsapp">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                    </svg>
+                    Rejoindre le groupe
+                </a>
+            </div>
+            
+            <div class="next-steps">
+                <h4>📋 Prochaines étapes :</h4>
+                <ul>
+                    <li><span>1.</span> Téléchargez et lisez le guide en entier</li>
+                    <li><span>2.</span> Rejoignez le groupe WhatsApp pour poser vos questions</li>
+                    <li><span>3.</span> Suivez la check-list chapitre par chapitre</li>
+                    <li><span>4.</span> Besoin d'aide personnalisée ? <a href="coaching.html">Découvrez le coaching</a></li>
+                </ul>
+            </div>
+            
+            <p class="back-home">
+                <a href="index.html">← Retour à l'accueil</a>
+            </p>
+        </div>
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+

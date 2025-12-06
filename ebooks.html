@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Books | HMIDA MADANI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=Barlow+Condensed:wght@400;500;600;700&family=Rubik+Mono+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-hm-large">
+                    <span class="logo-h">H</span><span class="logo-m">M</span>
+                </div>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="coachings.html" class="nav-link">Coachings</a></li>
+                <li><a href="ebooks.html" class="nav-link active">E-Books</a></li>
+                <li><a href="gallery.html" class="nav-link">Galerie</a></li>
+                <li><a href="partners.html" class="nav-link">Partenaires</a></li>
+                <li><a href="contact.html" class="nav-link cta-btn">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header Modern -->
+    <section class="page-hero">
+        <div class="page-hero-bg"></div>
+        <div class="page-hero-decoration">
+            <div class="deco-line deco-line-1"></div>
+            <div class="deco-line deco-line-2"></div>
+        </div>
+        <div class="container">
+            <div class="page-hero-content">
+                <div class="section-label">
+                    <span class="label-line"></span>
+                    <span>GUIDES</span>
+                    <span class="label-line"></span>
+                </div>
+                <h1 class="page-hero-title">Mes <span class="text-gradient">E-Books</span></h1>
+                <p class="page-hero-subtitle">Des guides complets pour t'entraîner où que tu sois</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- E-Books Modern -->
+    <section class="ebooks-modern">
+        <div class="container">
+            
+            <!-- E-Book 1 -->
+            <div class="ebook-card-modern">
+                <div class="ebook-card-badge">BESTSELLER</div>
+                <div class="ebook-card-content">
+                    <div class="ebook-card-cover">
+                        <div class="ebook-cover-placeholder">
+                            <span>COUVERTURE<br>E-BOOK 1</span>
+                        </div>
+                    </div>
+                    <div class="ebook-card-info">
+                        <span class="ebook-category">MUSCULATION</span>
+                        <h2>Guide Ultime de la <span class="text-gradient">Musculation</span></h2>
+                        <p class="ebook-desc">150+ pages de contenu exclusif avec tous mes secrets d'entraînement. Programmes complets, exercices illustrés et plan nutritionnel inclus.</p>
+                        <ul class="ebook-features-modern">
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>150+ pages de contenu</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>60+ exercices illustrés</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>4 programmes complets</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Plan nutritionnel inclus</span>
+                            </li>
+                        </ul>
+                        <div class="ebook-pricing-modern">
+                            <span class="price-old">49€</span>
+                            <span class="price-current">29€</span>
+                        </div>
+                        <a href="#" class="btn-cta btn-cta-primary">
+                            <span>Acheter</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- E-Book 2 -->
+            <div class="ebook-card-modern reverse">
+                <div class="ebook-card-content">
+                    <div class="ebook-card-cover">
+                        <div class="ebook-cover-placeholder green">
+                            <span>COUVERTURE<br>E-BOOK 2</span>
+                        </div>
+                    </div>
+                    <div class="ebook-card-info">
+                        <span class="ebook-category">NUTRITION</span>
+                        <h2>Nutrition Sportive <span class="text-gradient">Simplifiée</span></h2>
+                        <p class="ebook-desc">Arrête de te prendre la tête avec ton alimentation. Ce guide te donne toutes les clés pour manger en fonction de tes objectifs.</p>
+                        <ul class="ebook-features-modern">
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>100+ pages de contenu</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>50+ recettes healthy</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Calculateur de macros</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Plans alimentaires types</span>
+                            </li>
+                        </ul>
+                        <div class="ebook-pricing-modern">
+                            <span class="price-old">39€</span>
+                            <span class="price-current">24€</span>
+                        </div>
+                        <a href="#" class="btn-cta btn-cta-primary">
+                            <span>Acheter</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- E-Book 3 -->
+            <div class="ebook-card-modern">
+                <div class="ebook-card-content">
+                    <div class="ebook-card-cover">
+                        <div class="ebook-cover-placeholder red">
+                            <span>COUVERTURE<br>E-BOOK 3</span>
+                        </div>
+                    </div>
+                    <div class="ebook-card-info">
+                        <span class="ebook-category">MMA</span>
+                        <h2>Initiation au <span class="text-gradient">MMA</span></h2>
+                        <p class="ebook-desc">Tu veux te mettre aux arts martiaux mixtes ? Ce guide te donne les bases techniques et la préparation physique pour bien démarrer.</p>
+                        <ul class="ebook-features-modern">
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>80+ pages de contenu</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Techniques illustrées</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Programme débutant 8 semaines</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Préparation physique spécifique</span>
+                            </li>
+                        </ul>
+                        <div class="ebook-pricing-modern">
+                            <span class="price-old">29€</span>
+                            <span class="price-current">19€</span>
+                        </div>
+                        <a href="#" class="btn-cta btn-cta-primary">
+                            <span>Acheter</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Pack Section -->
+    <section class="pack-modern">
+        <div class="container">
+            <div class="pack-card-modern">
+                <div class="pack-badge-modern">ÉCONOMISE 32€</div>
+                <div class="pack-content">
+                    <div class="pack-info-modern">
+                        <h2>Pack <span class="text-gradient">Complet</span></h2>
+                        <p>Les 3 e-books réunis pour une transformation totale</p>
+                        <ul class="pack-includes-modern">
+                            <li>Guide Musculation <span>29€</span></li>
+                            <li>Guide Nutrition <span>24€</span></li>
+                            <li>Guide MMA <span>19€</span></li>
+                        </ul>
+                    </div>
+                    <div class="pack-action">
+                        <div class="pack-pricing">
+                            <span class="pack-old-price">72€</span>
+                            <span class="pack-new-price">40€</span>
+                        </div>
+                        <a href="#" class="btn-cta btn-cta-primary">
+                            <span>Acheter le pack</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-simple">
+        <div class="container">
+            <div class="footer-simple-content">
+                <div class="footer-logo-section">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-hm">
+                            <span class="logo-h">H</span><span class="logo-m">M</span>
+                        </div>
+                        <span class="logo-full">HMIDA</span>
+                    </a>
+                    <p>Coach MMA & Fitness</p>
+                </div>
+                <div class="footer-links-simple">
+                    <a href="coachings.html">Coachings</a>
+                    <a href="ebooks.html">E-Books</a>
+                    <a href="gallery.html">Galerie</a>
+                    <a href="partners.html">Partenaires</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom-simple">
+                <p>© 2024 HMIDA MADANI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

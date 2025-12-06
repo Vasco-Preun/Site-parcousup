@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coaching Parcoursup | Accompagnement personnalisé par Vasco Preun</title>
+    <meta name="description" content="Bénéficiez d'un coaching personnalisé pour réussir Parcoursup. Deux formules : Flash Décision ou Stratégie Complète. Accompagnement de A à Z.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
+</head>
+<body class="has-promo-banner">
+    <script>
+        function closeBanner() {
+            var banner = document.getElementById('promoBanner');
+            if (banner) {
+                banner.style.display = 'none';
+                document.body.classList.remove('has-promo-banner');
+                document.body.classList.add('promo-hidden');
+                sessionStorage.setItem('promoBannerClosed', 'true');
+            }
+        }
+    </script>
+    <!-- Promo Banner -->
+    <div class="promo-banner" id="promoBanner">
+        <div class="promo-banner-content">
+            <span class="promo-badge">Lancement 2026</span>
+            <span class="promo-text"><strong>Offre spéciale</strong> — Coaching Stratégie Complète : E-book offert (valeur 14,90€)</span>
+            <a href="#formules" class="promo-cta">
+                <span>Voir les formules</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+        </div>
+        <button class="promo-close" onclick="closeBanner()" aria-label="Fermer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+                <span class="logo-text">Vasco<span class="logo-accent">Preun</span></span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="coaching.html" class="nav-link active">Coaching</a></li>
+                <li><a href="temoignages.html" class="nav-link">Témoignages</a></li>
+                <li><a href="a-propos.html" class="nav-link">L'Expert</a></li>
+                <li><a href="ebook.html" class="nav-link cta-nav">E-Book</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg">
+            <div class="page-header-gradient"></div>
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="page-header-content">
+                <span class="page-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg> COACHING</span>
+                <h1 class="page-title">Un accompagnement <span class="title-gradient">sur-mesure</span></h1>
+                <p class="page-subtitle">Parce que chaque parcours est unique, bénéficiez de conseils personnalisés</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pourquoi un coaching -->
+    <section class="why-coaching">
+        <div class="container">
+            <div class="why-grid">
+                <div class="why-content">
+                    <span class="section-label">POURQUOI UN COACHING ?</span>
+                    <h2 class="section-title">Un guide, c'est bien.<br>Un accompagnement, c'est <span class="text-gradient">mieux</span>.</h2>
+                    <p class="why-text">
+                        Le guide Parcoursup vous donne les clés. Mais parfois, vous avez besoin de quelqu'un pour vous aider à ouvrir la bonne porte. Un coaching vous permet de :
+                    </p>
+                    <ul class="why-list">
+                        <li>
+                            <span class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+                            <div>
+                                <strong>Poser vos questions</strong>
+                                <p>Obtenez des réponses personnalisées à vos doutes et interrogations.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></span>
+                            <div>
+                                <strong>Faire relire vos lettres</strong>
+                                <p>Un regard expert sur vos projets de formation motivés.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
+                            <div>
+                                <strong>Affiner votre stratégie</strong>
+                                <p>Une sélection de vœux cohérente avec votre profil et vos ambitions.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+                            <div>
+                                <strong>Être accompagné</strong>
+                                <p>Ne plus être seul face aux décisions importantes.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="why-visual">
+                    <div class="coaching-illustration">
+                        <div class="illus-circle illus-circle-1"></div>
+                        <div class="illus-circle illus-circle-2"></div>
+                        <div class="illus-content">
+                            <span class="illus-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="48" height="48"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
+                            <p>Coaching<br>Personnalisé</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Les formules -->
+    <section class="coaching-offers" id="formules">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">NOS FORMULES</span>
+                <h2 class="section-title">Choisissez votre <span class="text-gradient">accompagnement</span></h2>
+                <p class="section-subtitle">Deux options adaptées à vos besoins et à votre budget</p>
+            </div>
+            
+            <div class="offers-grid">
+                <!-- Flash Décision -->
+                <div class="offer-card reveal">
+                    <div class="offer-header">
+                        <span class="offer-tag">Ponctuel</span>
+                        <h3 class="offer-name">Flash Décision</h3>
+                        <p class="offer-desc">Une aide courte et ciblée pour débloquer une situation précise</p>
+                    </div>
+                    
+                    <div class="offer-price">
+                        <span class="price-amount">49€</span>
+                        <span class="price-per">/ session</span>
+                    </div>
+                    
+                    <div class="offer-details">
+                        <h4>Ce qui est inclus :</h4>
+                        <ul class="offer-features">
+                            <li><span class="check">✓</span> Appel visio de 45 minutes</li>
+                            <li><span class="check">✓</span> Analyse rapide de votre situation</li>
+                            <li><span class="check">✓</span> Conseils personnalisés immédiats</li>
+                            <li><span class="check">✓</span> Réponses à toutes vos questions</li>
+                            <li><span class="check">✓</span> Compte-rendu écrit après la session</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="offer-ideal">
+                        <h4>Idéal pour :</h4>
+                        <ul>
+                            <li>Valider un choix de vœux</li>
+                            <li>Débloquer une lettre de motivation</li>
+                            <li>Comprendre une réponse d'admission</li>
+                            <li>Un conseil ponctuel urgent</li>
+                        </ul>
+                    </div>
+                    
+                    <a href="contact.html?formule=flash" class="btn btn-outline btn-large">
+                        <span>Réserver mon coaching Flash</span>
+                    </a>
+                </div>
+                
+                <!-- Stratégie Complète -->
+                <div class="offer-card offer-featured reveal">
+                    <div class="offer-ribbon"><svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> Recommandé</div>
+                    <div class="offer-header">
+                        <span class="offer-tag">Accompagnement complet</span>
+                        <h3 class="offer-name">Stratégie Complète</h3>
+                        <p class="offer-desc">Un suivi personnalisé de A à Z pour réussir Parcoursup sereinement</p>
+                    </div>
+                    
+                    <div class="offer-price">
+                        <span class="price-amount">199€</span>
+                        <span class="price-per">/ programme</span>
+                    </div>
+                    
+                    <div class="offer-details">
+                        <h4>Ce qui est inclus :</h4>
+                        <ul class="offer-features">
+                            <li><span class="check">✓</span> <strong>4 sessions de coaching</strong> (1h chacune)</li>
+                            <li><span class="check">✓</span> Analyse complète de votre profil</li>
+                            <li><span class="check">✓</span> Stratégie de vœux personnalisée</li>
+                            <li><span class="check">✓</span> Relecture de vos lettres de motivation</li>
+                            <li><span class="check">✓</span> Accompagnement phase d'admission</li>
+                            <li><span class="check">✓</span> <strong>Support WhatsApp illimité</strong></li>
+                            <li><span class="check">✓</span> <strong>E-Book offert</strong> (valeur 14,90€)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="offer-ideal">
+                        <h4>Idéal pour :</h4>
+                        <ul>
+                            <li>Un accompagnement de janvier à juillet</li>
+                            <li>Mettre toutes les chances de son côté</li>
+                            <li>Les profils atypiques ou en réorientation</li>
+                            <li>Les formations sélectives</li>
+                        </ul>
+                    </div>
+                    
+                    <a href="contact.html?formule=complet" class="btn btn-primary btn-large">
+                        <span>Démarrer ma Stratégie Complète</span>
+                        <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Déroulement -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">COMMENT ÇA MARCHE</span>
+                <h2 class="section-title">Le déroulement du <span class="text-gradient">coaching</span></h2>
+            </div>
+            
+            <div class="process-timeline">
+                <div class="process-step reveal">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Prise de contact</h3>
+                        <p>Remplissez le formulaire avec vos informations et votre projet. Je vous recontacte sous 24h pour planifier notre premier échange.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step reveal">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Session découverte</h3>
+                        <p>Lors de notre premier appel, je découvre votre profil, vos objectifs et vos contraintes pour établir une stratégie adaptée.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step reveal">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Travail personnalisé</h3>
+                        <p>Selon la formule choisie, nous travaillons ensemble sur vos vœux, vos lettres, et votre stratégie globale.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step reveal">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Suivi continu</h3>
+                        <p>Pour la formule complète, je reste disponible par WhatsApp tout au long du processus jusqu'à votre admission finale.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparatif -->
+    <section class="comparison-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">COMPARATIF</span>
+                <h2 class="section-title">Quelle formule <span class="text-gradient">choisir</span> ?</h2>
+            </div>
+            
+            <div class="comparison-table-wrapper">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>Flash Décision</th>
+                            <th class="featured">Stratégie Complète</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Prix</td>
+                            <td>49€</td>
+                            <td class="featured">199€</td>
+                        </tr>
+                        <tr>
+                            <td>Sessions de coaching</td>
+                            <td>1 session (45 min)</td>
+                            <td class="featured">4 sessions (1h)</td>
+                        </tr>
+                        <tr>
+                            <td>Analyse du profil</td>
+                            <td>Rapide</td>
+                            <td class="featured">Complète</td>
+                        </tr>
+                        <tr>
+                            <td>Relecture des lettres</td>
+                            <td>—</td>
+                            <td class="featured">✓ Illimitée</td>
+                        </tr>
+                        <tr>
+                            <td>Stratégie de vœux</td>
+                            <td>Conseils généraux</td>
+                            <td class="featured">✓ Personnalisée</td>
+                        </tr>
+                        <tr>
+                            <td>Support WhatsApp</td>
+                            <td>—</td>
+                            <td class="featured">✓ Illimité</td>
+                        </tr>
+                        <tr>
+                            <td>Accompagnement admission</td>
+                            <td>—</td>
+                            <td class="featured">✓ Inclus</td>
+                        </tr>
+                        <tr>
+                            <td>E-Book offert</td>
+                            <td>—</td>
+                            <td class="featured">✓ Offert</td>
+                        </tr>
+                        <tr>
+                            <td>Compte-rendu écrit</td>
+                            <td>✓</td>
+                            <td class="featured">✓ Après chaque session</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Garantie -->
+    <section class="guarantee-section">
+        <div class="container">
+            <div class="guarantee-card">
+                <div class="guarantee-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="48" height="48"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                <div class="guarantee-content">
+                    <h3>Garantie Satisfaction</h3>
+                    <p>Si après notre première session vous n'êtes pas satisfait, je vous rembourse intégralement. Pas de questions, pas de conditions. Votre confiance est ma priorité.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section-full">
+        <div class="cta-bg-pattern"></div>
+        <div class="container">
+            <div class="cta-content-centered">
+                <h2>Prêt à vous faire <span class="title-gradient">accompagner</span> ?</h2>
+                <p>Prenez contact dès maintenant et commencez votre préparation Parcoursup avec un expert à vos côtés.</p>
+                <div class="cta-buttons-centered">
+                    <a href="contact.html?formule=complet" class="btn btn-primary btn-large">
+                        <span>Réserver mon coaching</span>
+                        <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="ebook.html" class="btn btn-secondary btn-large">
+                        <span>Voir l'E-Book</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+                        <span class="logo-text">Vasco<span class="logo-accent">Preun</span></span>
+                    </a>
+                    <p class="footer-tagline">Votre guide vers la réussite Parcoursup</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li><a href="index.html">Accueil</a></li>
+                            <li><a href="ebook.html">E-Book</a></li>
+                            <li><a href="coaching.html">Coaching</a></li>
+                            <li><a href="temoignages.html">Témoignages</a></li>
+                            <li><a href="a-propos.html">L'Expert</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Contact</h4>
+                        <ul>
+                            <li><a href="mailto:contact@vascopreun.fr">contact@vascopreun.fr</a></li>
+                            <li><a href="contact.html">Nous contacter</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Légal</h4>
+                        <ul>
+                            <li><a href="#">Mentions légales</a></li>
+                            <li><a href="#">CGV</a></li>
+                            <li><a href="#">Confidentialité</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Vasco Preun. Tous droits réservés.</p>
+                <p class="footer-credit">Fait avec <svg class="inline-icon heart-icon" viewBox="0 0 24 24" fill="currentColor" stroke="none" width="14" height="14"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> pour les futurs étudiants</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

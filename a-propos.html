@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos de Vasco Preun | Expert Parcoursup</title>
+    <meta name="description" content="Découvrez le parcours de Vasco Preun, étudiant-entrepreneur à l'IESEG et créateur du guide Parcoursup. Un expert qui est passé par là.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
+</head>
+<body class="has-promo-banner">
+    <script>
+        function closeBanner() {
+            var banner = document.getElementById('promoBanner');
+            if (banner) {
+                banner.style.display = 'none';
+                document.body.classList.remove('has-promo-banner');
+                document.body.classList.add('promo-hidden');
+                sessionStorage.setItem('promoBannerClosed', 'true');
+            }
+        }
+    </script>
+    <!-- Promo Banner -->
+    <div class="promo-banner" id="promoBanner">
+        <div class="promo-banner-content">
+            <span class="promo-badge">Lancement 2026</span>
+            <span class="promo-text"><strong>Offre spéciale</strong> — E-book à 14,90€ au lieu de 29€ + accès groupe WhatsApp offert</span>
+            <a href="ebook.html" class="promo-cta">
+                <span>En profiter</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+        </div>
+        <button class="promo-close" onclick="closeBanner()" aria-label="Fermer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+                <span class="logo-text">Vasco<span class="logo-accent">Preun</span></span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="coaching.html" class="nav-link">Coaching</a></li>
+                <li><a href="temoignages.html" class="nav-link">Témoignages</a></li>
+                <li><a href="a-propos.html" class="nav-link active">L'Expert</a></li>
+                <li><a href="ebook.html" class="nav-link cta-nav">E-Book</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header page-header-small">
+        <div class="page-header-bg">
+            <div class="page-header-gradient"></div>
+        </div>
+        <div class="container">
+            <div class="page-header-content">
+                <span class="page-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> À PROPOS</span>
+                <h1 class="page-title">L'Expert <span class="title-gradient">Parcoursup</span></h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Hero -->
+    <section class="about-hero">
+        <div class="container">
+            <div class="about-hero-grid">
+                <div class="about-photo-large">
+                    <div class="photo-container">
+                        <img src="images/Vasco Preun.jpg" alt="Vasco Preun - Expert Parcoursup" class="about-img">
+                        <div class="photo-decoration-1"></div>
+                        <div class="photo-decoration-2"></div>
+                    </div>
+                </div>
+                <div class="about-intro-content">
+                    <h2>Bonjour, je suis <span class="text-gradient">Vasco Preun</span></h2>
+                    <p class="about-lead">
+                        Étudiant-entrepreneur à l'IESEG School of Management, j'ai créé ce guide 
+                        parce que j'aurais aimé l'avoir quand j'étais à votre place.
+                    </p>
+                    <div class="about-credentials">
+                        <div class="credential-card">
+                            <span class="credential-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
+                            <div>
+                                <strong>IESEG School of Management</strong>
+                                <span>École de commerce - Programme Grande École</span>
+                            </div>
+                        </div>
+                        <div class="credential-card">
+                            <span class="credential-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></span>
+                            <div>
+                                <strong>Fondateur de Nexus Circle</strong>
+                                <span>Agence de marketing digital & stratégie</span>
+                            </div>
+                        </div>
+                        <div class="credential-card">
+                            <span class="credential-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span>
+                            <div>
+                                <strong>Étudiant-Entrepreneur</strong>
+                                <span>Statut national étudiant-entrepreneur</span>
+                            </div>
+                        </div>
+                        <div class="credential-card">
+                            <span class="credential-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
+                            <div>
+                                <strong>Accompagnement Parcoursup</strong>
+                                <span>E-book & coaching personnalisé</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mon Histoire -->
+    <section class="story-section">
+        <div class="container">
+            <div class="story-content">
+                <div class="section-header section-header-left">
+                    <span class="section-label">MON HISTOIRE</span>
+                    <h2 class="section-title">Un parcours <span class="text-gradient">sinueux</span> devenu une force</h2>
+                </div>
+                
+                <div class="story-text">
+                    <p>
+                        Quand j'ai eu mon bac en 2023, je n'avais pas de plan clair. Comme beaucoup, j'ai fait 
+                        des choix sans vraiment comprendre les conséquences. Mon premier semestre post-bac ? 
+                        En <strong>IUT Carrières Sociales parcours Villes et Territoires Durables</strong> à Aix-en-Provence. 
+                        Une formation intéressante, mais qui ne correspondait pas à mes aspirations profondes.
+                    </p>
+                    <p>
+                        J'ai alors fait le choix de me réorienter vers l'<strong>IUT GEA à Marseille</strong> pour 
+                        le second semestre. Une décision difficile à prendre, mais qui m'a permis de mieux comprendre 
+                        mes centres d'intérêt : le business, l'entrepreneuriat, la stratégie.
+                    </p>
+                    <p>
+                        Depuis septembre 2024, je suis à l'<strong>IESEG</strong>, une des meilleures écoles de 
+                        commerce françaises, où j'ai obtenu le <strong>statut d'étudiant-entrepreneur</strong>. 
+                        Mon parcours atypique est devenu ma plus grande force : je sais ce que c'est de 
+                        douter, de se tromper, et surtout de rebondir rapidement.
+                    </p>
+                    <p>
+                        En parallèle de mes études, j'ai fondé <strong>Nexus Circle</strong>, une agence 
+                        spécialisée dans le marketing digital et la stratégie de communication. Cette 
+                        expérience entrepreneuriale m'a appris à structurer des offres, comprendre les 
+                        besoins des clients et créer de la valeur concrète.
+                    </p>
+                    <p>
+                        C'est naturellement que j'ai décidé de lancer cet <strong>accompagnement Parcoursup</strong> : 
+                        un e-book complet et des sessions de coaching personnalisées. Mon objectif est de 
+                        transmettre les méthodes et la vision stratégique qui m'ont permis de transformer 
+                        un parcours chaotique en réussite.
+                    </p>
+                </div>
+                
+                <div class="story-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-year">2023</div>
+                        <div class="timeline-content">
+                            <h4>Baccalauréat</h4>
+                            <p>Obtention du bac avec beaucoup d'incertitudes sur la suite</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">S1 2023-24</div>
+                        <div class="timeline-content">
+                            <h4>IUT Carrières Sociales - Aix</h4>
+                            <p>Parcours Villes et Territoires Durables, découverte que ce n'était pas ma voie</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">S2 2023-24</div>
+                        <div class="timeline-content">
+                            <h4>IUT GEA - Marseille</h4>
+                            <p>Réorientation rapide, découverte du monde de la gestion et du business</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">Sept. 2024</div>
+                        <div class="timeline-content">
+                            <h4>IESEG School of Management</h4>
+                            <p>Intégration en école de commerce, obtention du statut étudiant-entrepreneur</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2024</div>
+                        <div class="timeline-content">
+                            <h4>Accompagnement Parcoursup</h4>
+                            <p>Lancement du guide complet et des offres de coaching personnalisé</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2025</div>
+                        <div class="timeline-content">
+                            <h4>Création de Nexus Circle</h4>
+                            <p>Lancement de mon agence de marketing digital et stratégie de communication</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission -->
+    <section class="mission-section">
+        <div class="container">
+            <div class="mission-card">
+                <div class="mission-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="48" height="48"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7z"/></svg></div>
+                <h3>Ma mission</h3>
+                <p class="mission-text">
+                    Vous donner les <strong>clés de lucidité</strong> que j'aurais aimé avoir. 
+                    Parcoursup peut sembler flou, parfois injuste — mais avec la bonne stratégie, 
+                    vous pouvez reprendre la main sur votre orientation.
+                </p>
+                <p class="mission-subtext">
+                    Je ne suis pas là pour vous dire quoi choisir, mais pour vous aider à faire 
+                    <strong>le choix qui vous ressemble</strong>, en toute connaissance de cause.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pourquoi me faire confiance -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">POURQUOI ME FAIRE CONFIANCE</span>
+                <h2 class="section-title">Ce qui fait la <span class="text-gradient">différence</span></h2>
+            </div>
+            
+            <div class="trust-grid">
+                <div class="trust-card reveal">
+                    <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="40" height="40"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+                    <h3>Expérience terrain</h3>
+                    <p>Je suis passé par Parcoursup plusieurs fois, avec ses réussites et ses échecs. Je connais la plateforme de l'intérieur.</p>
+                </div>
+                
+                <div class="trust-card reveal">
+                    <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="40" height="40"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg></div>
+                    <h3>Réorientations réussies</h3>
+                    <p>Avoir changé de voie m'a appris l'importance d'un Plan B solide et d'une stratégie bien pensée.</p>
+                </div>
+                
+                <div class="trust-card reveal">
+                    <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="40" height="40"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+                    <h3>Recherche approfondie</h3>
+                    <p>Ce guide s'appuie sur les sources officielles (Parcoursup.gouv.fr, L'Étudiant, Service-Public) et des dizaines de témoignages.</p>
+                </div>
+                
+                <div class="trust-card reveal">
+                    <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="40" height="40"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                    <h3>Proximité d'âge</h3>
+                    <p>Je comprends vos doutes et vos angoisses parce que je les ai vécus il n'y a pas si longtemps. Pas de discours déconnecté.</p>
+                </div>
+                
+                <div class="trust-card reveal">
+                    <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="40" height="40"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+                    <h3>Transparence totale</h3>
+                    <p>Pas de promesses miraculeuses. Je vous donne des outils et une méthode, le reste dépend de votre travail.</p>
+                </div>
+                
+                <div class="trust-card reveal">
+                    <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="40" height="40"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></div>
+                    <h3>Vision entrepreneuriale</h3>
+                    <p>Mon parcours entrepreneurial m'a appris à penser stratégie, à anticiper les obstacles et à trouver des solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Valeurs -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">MES VALEURS</span>
+                <h2 class="section-title">Ce en quoi je <span class="text-gradient">crois</span></h2>
+            </div>
+            
+            <div class="values-list">
+                <div class="value-row reveal">
+                    <div class="value-number">01</div>
+                    <div class="value-content">
+                        <h3>La lucidité plutôt que les rêves</h3>
+                        <p>Mieux vaut un choix réaliste qui correspond à votre profil qu'un fantasme qui mène à l'échec ou à la déception.</p>
+                    </div>
+                </div>
+                
+                <div class="value-row reveal">
+                    <div class="value-number">02</div>
+                    <div class="value-content">
+                        <h3>L'échec n'est pas une fin</h3>
+                        <p>Se tromper de voie, c'est humain. Ce qui compte, c'est de savoir rebondir et de transformer cette expérience en force.</p>
+                    </div>
+                </div>
+                
+                <div class="value-row reveal">
+                    <div class="value-number">03</div>
+                    <div class="value-content">
+                        <h3>La méthode avant le hasard</h3>
+                        <p>Parcoursup n'est pas une loterie. Avec une bonne stratégie, vous maximisez considérablement vos chances de succès.</p>
+                    </div>
+                </div>
+                
+                <div class="value-row reveal">
+                    <div class="value-number">04</div>
+                    <div class="value-content">
+                        <h3>L'autonomie avant tout</h3>
+                        <p>Mon rôle n'est pas de décider pour vous, mais de vous donner les outils pour faire vos propres choix éclairés.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section-full">
+        <div class="cta-bg-pattern"></div>
+        <div class="container">
+            <div class="cta-content-centered">
+                <h2>Prêt à prendre votre <span class="title-gradient">avenir</span> en main ?</h2>
+                <p>Découvrez mes ressources pour réussir Parcoursup ou contactez-moi pour un accompagnement personnalisé.</p>
+                <div class="cta-buttons-centered">
+                    <a href="ebook.html" class="btn btn-primary btn-large">
+                        <span>Découvrir l'E-Book</span>
+                        <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="coaching.html" class="btn btn-secondary btn-large">
+                        <span>Voir le Coaching</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+                        <span class="logo-text">Vasco<span class="logo-accent">Preun</span></span>
+                    </a>
+                    <p class="footer-tagline">Votre guide vers la réussite Parcoursup</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li><a href="index.html">Accueil</a></li>
+                            <li><a href="ebook.html">E-Book</a></li>
+                            <li><a href="coaching.html">Coaching</a></li>
+                            <li><a href="temoignages.html">Témoignages</a></li>
+                            <li><a href="a-propos.html">L'Expert</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Contact</h4>
+                        <ul>
+                            <li><a href="mailto:contact@vascopreun.fr">contact@vascopreun.fr</a></li>
+                            <li><a href="contact.html">Nous contacter</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Légal</h4>
+                        <ul>
+                            <li><a href="#">Mentions légales</a></li>
+                            <li><a href="#">CGV</a></li>
+                            <li><a href="#">Confidentialité</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Vasco Preun. Tous droits réservés.</p>
+                <p class="footer-credit">Fait avec <svg class="inline-icon heart-icon" viewBox="0 0 24 24" fill="currentColor" stroke="none" width="14" height="14"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> pour les futurs étudiants</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

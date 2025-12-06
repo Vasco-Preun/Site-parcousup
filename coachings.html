@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coachings | HMIDA MADANI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=Barlow+Condensed:wght@400;500;600;700&family=Rubik+Mono+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-hm-large">
+                    <span class="logo-h">H</span><span class="logo-m">M</span>
+                </div>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="coachings.html" class="nav-link active">Coachings</a></li>
+                <li><a href="ebooks.html" class="nav-link">E-Books</a></li>
+                <li><a href="gallery.html" class="nav-link">Galerie</a></li>
+                <li><a href="partners.html" class="nav-link">Partenaires</a></li>
+                <li><a href="contact.html" class="nav-link cta-btn">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header Modern -->
+    <section class="page-hero">
+        <div class="page-hero-bg"></div>
+        <div class="page-hero-decoration">
+            <div class="deco-line deco-line-1"></div>
+            <div class="deco-line deco-line-2"></div>
+        </div>
+        <div class="container">
+            <div class="page-hero-content">
+                <div class="section-label">
+                    <span class="label-line"></span>
+                    <span>PROGRAMMES</span>
+                    <span class="label-line"></span>
+                </div>
+                <h1 class="page-hero-title">Mes <span class="text-gradient">Coachings</span></h1>
+                <p class="page-hero-subtitle">Des programmes personnalisés pour atteindre tes objectifs</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Modern -->
+    <section class="services-modern">
+        <div class="container">
+            
+            <!-- Service 1: MMA -->
+            <div class="service-card-modern" id="mma">
+                <div class="service-card-number">01</div>
+                <div class="service-card-content">
+                    <div class="service-card-info">
+                        <div class="service-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="8" r="5"/>
+                                <path d="M3 21v-2a7 7 0 0 1 7-7h4a7 7 0 0 1 7 7v2"/>
+                                <path d="M8 11l-3 4M16 11l3 4"/>
+                            </svg>
+                        </div>
+                        <h2>Coaching <span class="text-gradient">MMA</span></h2>
+                        <p class="service-card-desc">Apprends les techniques de combat mixte avec un entraînement adapté à ton niveau. Boxe, lutte, jiu-jitsu et conditionnement physique.</p>
+                        <ul class="service-card-list">
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Techniques de frappe pieds-poings</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Lutte et projections</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Combat au sol</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Préparation physique spécifique</span>
+                            </li>
+                        </ul>
+                        <div class="service-card-price">
+                            <span class="price-from">À partir de</span>
+                            <span class="price-amount">50€</span>
+                            <span class="price-period">/séance</span>
+                        </div>
+                        <a href="contact.html?service=mma" class="btn-cta btn-cta-primary">
+                            <span>Réserver</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                    <div class="service-card-image">
+                        <div class="service-image-wrapper">
+                            <div class="service-image-placeholder">
+                                <span>PHOTO<br>MMA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 2: Fitness -->
+            <div class="service-card-modern reverse" id="fitness">
+                <div class="service-card-number">02</div>
+                <div class="service-card-content">
+                    <div class="service-card-info">
+                        <div class="service-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M6 12h12"/>
+                                <path d="M4 10v4"/>
+                                <path d="M8 8v8"/>
+                                <path d="M16 8v8"/>
+                                <path d="M20 10v4"/>
+                            </svg>
+                        </div>
+                        <h2>Coaching <span class="text-gradient">Fitness</span></h2>
+                        <p class="service-card-desc">Programmes de musculation personnalisés pour développer ta masse musculaire et sculpter ton corps. Suivi nutritionnel inclus.</p>
+                        <ul class="service-card-list">
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Programme sur mesure</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Suivi nutritionnel</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Exercices techniques</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Support WhatsApp</span>
+                            </li>
+                        </ul>
+                        <div class="service-card-price">
+                            <span class="price-from">À partir de</span>
+                            <span class="price-amount">99€</span>
+                            <span class="price-period">/mois</span>
+                        </div>
+                        <a href="contact.html?service=fitness" class="btn-cta btn-cta-primary">
+                            <span>Commencer</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                    <div class="service-card-image">
+                        <div class="service-image-wrapper">
+                            <div class="service-image-placeholder">
+                                <span>PHOTO<br>FITNESS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 3: Perte de poids -->
+            <div class="service-card-modern" id="weightloss">
+                <div class="service-card-number">03</div>
+                <div class="service-card-content">
+                    <div class="service-card-info">
+                        <div class="service-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                            </svg>
+                        </div>
+                        <h2>Perte de <span class="text-gradient">Poids</span></h2>
+                        <p class="service-card-desc">Programme combinant entraînement intelligent et nutrition adaptée pour une transformation durable. Pas de régimes drastiques.</p>
+                        <ul class="service-card-list">
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Plan alimentaire personnalisé</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Cardio optimisé</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Suivi hebdomadaire</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Résultats durables</span>
+                            </li>
+                        </ul>
+                        <div class="service-card-price">
+                            <span class="price-from">Programme 12 semaines</span>
+                            <span class="price-amount">249€</span>
+                        </div>
+                        <a href="contact.html?service=weightloss" class="btn-cta btn-cta-primary">
+                            <span>Transformer</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                    <div class="service-card-image">
+                        <div class="service-image-wrapper">
+                            <div class="service-image-placeholder">
+                                <span>PHOTO<br>TRANSFORMATION</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 4: Online -->
+            <div class="service-card-modern reverse" id="online">
+                <div class="service-card-number">04</div>
+                <div class="service-card-content">
+                    <div class="service-card-info">
+                        <div class="service-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                                <line x1="8" y1="21" x2="16" y2="21"/>
+                                <line x1="12" y1="17" x2="12" y2="21"/>
+                            </svg>
+                        </div>
+                        <h2>Coaching <span class="text-gradient">En Ligne</span></h2>
+                        <p class="service-card-desc">Programme personnalisé où que tu sois. Application dédiée, vidéos d'exercices et suivi aussi efficace qu'en présentiel.</p>
+                        <ul class="service-card-list">
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Application avec ton programme</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Vidéos exercices détaillées</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Chat illimité</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Appels vidéo mensuels</span>
+                            </li>
+                        </ul>
+                        <div class="service-card-price">
+                            <span class="price-from">À partir de</span>
+                            <span class="price-amount">79€</span>
+                            <span class="price-period">/mois</span>
+                        </div>
+                        <a href="contact.html?service=online" class="btn-cta btn-cta-primary">
+                            <span>Démarrer</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                    <div class="service-card-image">
+                        <div class="service-image-wrapper">
+                            <div class="service-image-placeholder">
+                                <span>PHOTO<br>ONLINE</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-bg-effects">
+            <div class="cta-line cta-line-1"></div>
+            <div class="cta-line cta-line-2"></div>
+            <div class="cta-line cta-line-3"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Une <span class="text-gradient">question</span> ?</h2>
+                <p class="cta-text">Contacte-moi pour discuter de tes objectifs</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn-cta btn-cta-primary">
+                        <span>Me contacter</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-simple">
+        <div class="container">
+            <div class="footer-simple-content">
+                <div class="footer-logo-section">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-hm">
+                            <span class="logo-h">H</span><span class="logo-m">M</span>
+                        </div>
+                        <span class="logo-full">HMIDA</span>
+                    </a>
+                    <p>Coach MMA & Fitness</p>
+                </div>
+                <div class="footer-links-simple">
+                    <a href="coachings.html">Coachings</a>
+                    <a href="ebooks.html">E-Books</a>
+                    <a href="gallery.html">Galerie</a>
+                    <a href="partners.html">Partenaires</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom-simple">
+                <p>© 2024 HMIDA MADANI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

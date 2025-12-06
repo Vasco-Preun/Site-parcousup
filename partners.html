@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partenaires | HMIDA MADANI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=Barlow+Condensed:wght@400;500;600;700&family=Rubik+Mono+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-hm-large">
+                    <span class="logo-h">H</span><span class="logo-m">M</span>
+                </div>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="coachings.html" class="nav-link">Coachings</a></li>
+                <li><a href="ebooks.html" class="nav-link">E-Books</a></li>
+                <li><a href="gallery.html" class="nav-link">Galerie</a></li>
+                <li><a href="partners.html" class="nav-link active">Partenaires</a></li>
+                <li><a href="contact.html" class="nav-link cta-btn">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header Modern -->
+    <section class="page-hero">
+        <div class="page-hero-bg"></div>
+        <div class="page-hero-decoration">
+            <div class="deco-line deco-line-1"></div>
+            <div class="deco-line deco-line-2"></div>
+        </div>
+        <div class="container">
+            <div class="page-hero-content">
+                <div class="section-label">
+                    <span class="label-line"></span>
+                    <span>CODES PROMO</span>
+                    <span class="label-line"></span>
+                </div>
+                <h1 class="page-hero-title">Mes <span class="text-gradient">Partenaires</span></h1>
+                <p class="page-hero-subtitle">Réductions exclusives chez mes partenaires</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Modern -->
+    <section class="partners-modern">
+        <div class="container">
+            <div class="partners-grid-modern">
+                
+                <!-- Partner 1 -->
+                <div class="partner-card-modern">
+                    <div class="partner-discount-badge">-20%</div>
+                    <div class="partner-logo-modern">
+                        <span>LOGO</span>
+                    </div>
+                    <h3>Marque Nutrition</h3>
+                    <p>Suppléments et protéines</p>
+                    <div class="partner-code-modern">
+                        <span class="code-value" id="code1">HMIDA20</span>
+                        <button class="code-copy-btn" onclick="copyCode('code1')">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                            </svg>
+                            <span>Copier</span>
+                        </button>
+                    </div>
+                    <a href="#" class="partner-link-modern" target="_blank">
+                        <span>Visiter le site</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Partner 2 -->
+                <div class="partner-card-modern">
+                    <div class="partner-discount-badge">-15%</div>
+                    <div class="partner-logo-modern">
+                        <span>LOGO</span>
+                    </div>
+                    <h3>Sportswear</h3>
+                    <p>Vêtements de sport</p>
+                    <div class="partner-code-modern">
+                        <span class="code-value" id="code2">HMIDA15</span>
+                        <button class="code-copy-btn" onclick="copyCode('code2')">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                            </svg>
+                            <span>Copier</span>
+                        </button>
+                    </div>
+                    <a href="#" class="partner-link-modern" target="_blank">
+                        <span>Visiter le site</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Partner 3 -->
+                <div class="partner-card-modern">
+                    <div class="partner-discount-badge">-25%</div>
+                    <div class="partner-logo-modern">
+                        <span>LOGO</span>
+                    </div>
+                    <h3>Équipement MMA</h3>
+                    <p>Gants et protections</p>
+                    <div class="partner-code-modern">
+                        <span class="code-value" id="code3">HMIDA25</span>
+                        <button class="code-copy-btn" onclick="copyCode('code3')">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                            </svg>
+                            <span>Copier</span>
+                        </button>
+                    </div>
+                    <a href="#" class="partner-link-modern" target="_blank">
+                        <span>Visiter le site</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Partner 4 -->
+                <div class="partner-card-modern">
+                    <div class="partner-discount-badge">-30%</div>
+                    <div class="partner-logo-modern">
+                        <span>LOGO</span>
+                    </div>
+                    <h3>Fitness App</h3>
+                    <p>Application de suivi</p>
+                    <div class="partner-code-modern">
+                        <span class="code-value" id="code4">HMIDAVIP</span>
+                        <button class="code-copy-btn" onclick="copyCode('code4')">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                            </svg>
+                            <span>Copier</span>
+                        </button>
+                    </div>
+                    <a href="#" class="partner-link-modern" target="_blank">
+                        <span>Visiter le site</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-simple">
+        <div class="container">
+            <div class="footer-simple-content">
+                <div class="footer-logo-section">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-hm">
+                            <span class="logo-h">H</span><span class="logo-m">M</span>
+                        </div>
+                        <span class="logo-full">HMIDA</span>
+                    </a>
+                    <p>Coach MMA & Fitness</p>
+                </div>
+                <div class="footer-links-simple">
+                    <a href="coachings.html">Coachings</a>
+                    <a href="ebooks.html">E-Books</a>
+                    <a href="gallery.html">Galerie</a>
+                    <a href="partners.html">Partenaires</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom-simple">
+                <p>© 2024 HMIDA MADANI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast -->
+    <div class="toast" id="toast">
+        <span class="toast-message">Code copié !</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
